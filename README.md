@@ -2,8 +2,6 @@
 
 Aplikasi antrean pasien puskesmas berbasis struktur data **Queue (singly linked list)** dengan **nomor antrean tetap**.
 
-Proyek kelompok mata kuliah Struktur Data dan Algoritma, Kelas 3B, Program Studi Teknik Informatika, UIN Syarif Hidayatullah Jakarta.
-
 ## Latar belakang
 
 Pendaftaran daring puskesmas belum selalu menjamin antrean berjalan tertib. Pada Oktober 2026, seorang pasien Puskesmas Medokan Ayu, Surabaya, mengeluhkan nomor antreannya berubah dari 20 menjadi 78. NomorKu menjaga urutan pendaftaran dengan prinsip FIFO. Nomor pasien tidak pernah diganti, dan aturan untuk pasien yang terlambat berlaku sama untuk semua pasien.
@@ -43,8 +41,8 @@ Python 3.9 atau lebih baru. Program hanya memakai modul bawaan Python, jadi tida
 ## Cara menjalankan
 
 ```bash
-git clone https://github.com/Salwa-Syaharani/NomorKu_SDA.git
-cd NomorKu_SDA
+git clone https://github.com/Salwa-Syaharani/Sistem-Antrean_SDA.git
+cd Sistem-Antrean_SDA
 python nomorku.py
 ```
 
